@@ -1,0 +1,4 @@
+$count = 3
+title = TextContent("OpenUI Spatial", "title")
+summary = TextContent($count > 0 ? "Three vehicles online" : "No vehicles online", "body")
+root = Stack([title, summary], "vertical", 12)

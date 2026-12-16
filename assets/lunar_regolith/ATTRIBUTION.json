@@ -1,0 +1,35 @@
+{
+  "title": "Rocks Ground 01",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/rocks_ground_01",
+  "license_url": "https://polyhaven.com/license",
+  "notes": "Optional visual material for a fictional lunar environment; Earth rock texture, not lunar sample data; rendering only, does not alter the model.",
+  "maps": {
+    "albedo": {
+      "path": "albedo_1k.jpg",
+      "size": 748640,
+      "sha256": "294214908cbb1785125954ac5e631cb12ad05f2c2960458cf5fc485799841294",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_01/rocks_ground_01_diff_1k.jpg"
+    },
+    "normal_gl": {
+      "path": "normal_gl_1k.png",
+      "size": 2443458,
+      "sha256": "f3bce3e8c29e2c0665b6e1f8a8216579d46c3137cd131e0f7098c8a8ed86ec1e",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rocks_ground_01/rocks_ground_01_nor_gl_1k.png"
+    },
+    "roughness": {
+      "path": "roughness_1k.jpg",
+      "size": 437367,
+      "sha256": "cfdf41c4c78634f7fa11666ec39c190eb5f48880efe073fb20e9f243cb4e7398",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_01/rocks_ground_01_rough_1k.jpg"
+    }
+  },
+  "project_generated_primary_albedo": {
+    "path": "regolith_albedo.png",
+    "sha256": "f6d66a22ae72be79cf26b03751aa7edbaacadb5559d96002a5e7c30da5030539",
+    "method": "Generated for OpenUI Spatial with OpenAI image generation",
+    "use": "Primary tiled color texture on the native lunar terrain; not a photograph or a flattened scene",
+    "other_maps": "CC0 Poly Haven normal and roughness maps remain credited separately above"
+  }
+}

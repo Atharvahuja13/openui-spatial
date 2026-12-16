@@ -1,0 +1,11 @@
+$drive_enabled = false
+$scanner_enabled = false
+$mission_note = "South ridge sample"
+heading = TextContent("Lunar rover controls", "title")
+mission_note_input = Input("mission_note", "Add a short field note", "text", {}, $mission_note)
+root = Card([heading, mission_note_input], "ARES / FIELD CONSOLE")
+drive_status = TextContent("Drive system: " + ($drive_enabled ? "ENGAGED" : "PARKED"), "large")
+scanner_status = TextContent("Terrain scanner: " + ($scanner_enabled ? "ACTIVE" : "STANDBY"), "body")
+drive_button = Button($drive_enabled ? "Park rover" : "Engage drive", @Set($drive_enabled, !$drive_enabled), "primary")
+scanner_button = Button($scanner_enabled ? "Stop scan" : "Start scan", @Set($scanner_enabled, !$scanner_enabled), "secondary")
+root = Card([heading, mission_note_input, drive_status, scanner_status, drive_button, scanner_button], "ARES / FIELD CONSOLE")

@@ -1,0 +1,3 @@
+$data = {rows: [{height: 12.5}, {height: 8.0}]}
+value = TextContent($data.rows[0].height, "body")
+root = Stack([value], "vertical", 8)

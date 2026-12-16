@@ -1,0 +1,7 @@
+$count = 4
+root = Card([title, description, metric, add_button, reset_button], "A small live interface")
+title = TextContent("OpenUI Spatial", "title")
+description = TextContent("OpenUI Lang arrives in chunks. Godot builds native controls as each binding becomes usable.", "body")
+metric = TextContent("Active sparks: " + $count, "large")
+add_button = Button("Add a spark", @Set($count, $count + 1), "primary")
+reset_button = Button("Reset", @Reset($count), "secondary")
